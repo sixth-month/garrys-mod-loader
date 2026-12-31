@@ -1,0 +1,151 @@
+(:serenity-scene
+  :version 1
+  :id 17454767738831113013
+  :name "garrys-mod-loader"
+  :description ""
+  :entities ((:id 1
+      :parent nil
+      :name "Garry's Mod loader panel"
+      :active t
+      :components ((:game-loader-ui :phase 0)
+        (:local
+          :position (17.8816 -2.15 -5.3137)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (1.0 1.0 1.0))
+        (:world-panel
+          :doc "ui/garrys-mod-loader.sexp"
+          :width 700
+          :height 440
+          :scale 0.00185
+          :lit 0
+          :interactive 1
+          :layer 0
+          :transparent 1)))
+    (:id 2
+      :parent nil
+      :name "Spawn"
+      :active t
+      :components ((:local
+          :position (17.8816 -3.6322 -3.3528)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (1.0 1.0 1.0))
+        (:spawn-point :name "Spawn" :default 1 :active 1)))
+    (:id 3
+      :parent nil
+      :name "Platform"
+      :active t
+      :components ((:body :motion 0 :layer 0 :mass 0.0)
+        (:local
+          :position (17.8816 -3.9583 -4.7235)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (8.0 0.5 8.0))
+        (:model :asset 0 :node 4294967295 :flags 0 :hidden 0)
+        (:model-path :path "world_edit_cube_model")
+        (:shape
+          :kind 1
+          :half (0.25 0.25 0.25)
+          :radius 0.0
+          :half-height 0.0
+          :offset (0.0 0.0 0.0)
+          :asset 0)))
+    (:id 4
+      :parent nil
+      :name "Sign"
+      :active t
+      :components ((:local
+          :position (17.8816 -2.7324 -5.063)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (1.0 1.0 1.0))
+        (:text
+          :chars "Push the button - Garry's Mod"
+          :color (1.0 1.0 1.0 1.0)
+          :outline (0.0 0.0 0.0 1.0)
+          :outline-width 0.1
+          :scale 0.16
+          :max-width 0.0
+          :line-spacing 1.0
+          :align 1
+          :valign 1)
+        (:world-panel
+          :doc "assets/ui/world-text.sexp"
+          :width 440
+          :height 80
+          :scale 0.00166667
+          :lit 0
+          :interactive 0
+          :layer 0
+          :transparent 1)))
+    (:id 5
+      :parent nil
+      :name "Sky & Environment"
+      :active t
+      :components ((:environment
+          :ev100 14.5
+          :contrast 1.0
+          :saturation 1.0
+          :sky 30000.0
+          :has 3
+          :tonemapper 0
+          :auto-exposure 1
+          :ev100-min -2.0
+          :ev100-max 16.0)
+        (:local
+          :position (0.0 0.0 0.0)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (1.0 1.0 1.0))
+        (:sky
+          :kind 1
+          :asset 0
+          :intensity 30000.0
+          :radius 0.0
+          :priority 0.0
+          :global 1
+          :zenith (0.18 0.38 0.72)
+          :horizon (0.62 0.76 0.88)
+          :ground (0.22 0.2 0.18)
+          :sharpness 1.0
+          :breathe-amount 0.0
+          :breathe-period 0.0)))
+    (:id 6
+      :parent nil
+      :name "Sun"
+      :active t
+      :components ((:light
+          :kind 0
+          :color (1.0 0.98 0.95)
+          :intensity 100000.0
+          :range 0.0
+          :inner 0.0
+          :outer 0.0
+          :shadows 1)
+        (:local
+          :position (0.0 20.0 0.0)
+          :rotation (-0.35 0.35 0.14 0.85)
+          :scale (1.0 1.0 1.0))))
+    (:id 7
+      :parent nil
+      :name "Garry's Mod loader"
+      :active t
+      :components ((:body :motion 2 :layer 1 :mass 0.0)
+        (:body-material :friction 0.45 :restitution 0.05 :density 950.0 :tag 8)
+        (:button
+          :travel 0.02
+          :spring 6.0
+          :press-at 0.6
+          :release-at 0.3
+          :debounce 50.0
+          :pressed 0
+          :count 0)
+        (:game-loader :app-id 4000 :state 0 :path "")
+        (:local
+          :position (17.8816 -2.9249 -5.112)
+          :rotation (0.0 0.0 0.0 1.0)
+          :scale (1.0 1.0 1.0))
+        (:model :asset 10789976878192438215 :node 4294967295 :flags 0 :hidden 0)
+        (:shape
+          :kind 1
+          :half (0.045 0.045 0.02)
+          :radius 0.0
+          :half-height 0.0
+          :offset (0.0 0.0 0.0)
+          :asset 0)))))

@@ -1,0 +1,18 @@
+(:serenity-game-loader
+  :version 1
+  :id 9183270456102817366
+  :name "garrys-mod"
+  :title "Garry's Mod"
+  :description "Game loader addon for Garry's Mod (Steam App 4000)."
+  :author "Serenity"
+  :addon-version "1.0.0"
+  :app-ids (4000)
+  :world "worlds/garrys-mod-loader.world-desc"
+  :icon "worlds/garrys-mod-loader.png"
+  :source-dir "source"
+  :entry "source/game.lisp"
+  :sources ("source/io.lisp"
+            "source/source-game.lisp"
+            "source/game.lisp")
+  :ui ("ui/garrys-mod-loader.sexp")
+  :formats (:dds :kv :lzma :source-mdl :source-gma :source-vpk :source-bsp :source-vtf :source-sky :source-convert))

@@ -1,0 +1,8 @@
+(:serenity-world
+  :version 1
+  :id 9183270456102817366
+  :name "garrys-mod-loader"
+  :description "World for the Garry's Mod game loader (app 4000): a platform, a spawn point, a sign, and the Garry's Mod loader."
+  :icon "garrys-mod-loader.png"
+  :default-scene 17454767738831113013
+  :scenes (17454767738831113013))
